@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>医療費控除 計算ツール【2026年分】｜セルフメディケーション税制と比べていくら戻るか</title>
+<meta name="description" content="年収と1年間の医療費を入れるだけで、医療費控除の額と、所得税・住民税がいくら安くなるかを計算。市販薬のセルフメディケーション税制とどちらが得かも比べられる無料ツールです。対象になる費用の一覧つき。">
+<link rel="canonical" href="https://okanenokeisan.com/kakutei/iryouhi/">
+<!--sw-head-->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="副業・フリーランスの確定申告 かんたん計算">
+<meta property="og:title" content="医療費控除 計算ツール【2026年分】｜セルフメディケーション税制と比べていくら戻るか">
+<meta property="og:description" content="年収と1年間の医療費を入れるだけで、医療費控除の額と、所得税・住民税がいくら安くなるかを計算。市販薬のセルフメディケーション税制とどちらが得かも比べられる無料ツールです。対象になる費用の一覧つき。">
+<meta property="og:url" content="https://okanenokeisan.com/kakutei/iryouhi/">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CTGWFB173X"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-CTGWFB173X');</script>
+<!--/sw-head-->
+<link rel="stylesheet" href="../assets/style.css">
+<style>#result td.num{white-space:nowrap}</style>
+</head>
+<body>
+<header class="site-header"><div><a href="/kakutei/">副業・フリーランスの確定申告 かんたん計算</a></div></header>
+<div class="wrap">
+<!--sw-pr--><p class="pr-note" style="font-size:.75rem;color:var(--muted);margin:0 0 8px">※このページには広告（PR）が含まれます。</p><!--/sw-pr-->
+  <h1>医療費控除 計算（2026年分）</h1>
+  <p class="lead">年収と1年間の医療費から、<strong>医療費控除の額</strong>と<strong>戻ってくる税金の目安</strong>を計算します。市販薬の<strong>セルフメディケーション税制</strong>とどちらが得かも比べられます。</p>
+
+  <div class="card">
+    <div class="row">
+      <div class="field"><label for="salary">年収（給与の額面）</label><input type="number" id="salary" min="0" value="400">
+        <div class="hint">万円単位（ボーナス込み）</div></div>
+      <div class="field"><label for="age">年齢</label><select id="age"><option value="u40">39歳以下</option><option value="40">40〜64歳</option></select></div>
+    </div>
+    <div class="row">
+      <div class="field"><label for="paid">1年間に支払った医療費</label><input type="number" id="paid" min="0" value="200000">
+        <div class="hint">円単位。同じ家計の家族の分も合計できます</div></div>
+      <div class="field"><label for="hoten">保険金などで戻ったお金</label><input type="number" id="hoten" min="0" value="0">
+        <div class="hint">円単位。入院給付金、高額療養費、出産育児一時金など</div></div>
+    </div>
+    <div class="row">
+      <div class="field"><label for="otc">対象の市販薬を買った金額</label><input type="number" id="otc" min="0" value="0">
+        <div class="hint">円単位。レシートの★印などが目印です</div></div>
+      <div class="field"><label for="check">健康診断や予防接種</label><select id="check"><option value="yes">受けた</option><option value="no">受けていない</option></select>
+        <div class="hint">セルフメディケーション税制の条件です</div></div>
+    </div>
+    <button id="calc">計算する</button>
+  </div>
+
+  <div class="card" id="result" hidden></div>
+
+  <!--sw-ad--><div class="ad on"><p style="margin:0 0 4px;font-size:.75rem;color:var(--muted);font-weight:700">PR（広告）</p><p style="margin:0 0 6px;font-weight:700">確定申告の書類づくりを、ソフトで手早く済ませたい方へ</p><ul style="margin:0;padding-left:1.2em"><li style="margin:4px 0"><a href="https://px.a8.net/svt/ejp?a8mat=4BEK9C+E2NWKY+35XE+5YJRM&id1=kakutei&id2=iryouhi" rel="nofollow sponsored">やよいの青色申告オンライン</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BEK9C+E2NWKY+35XE+5YJRM" alt=""><br><small style="color:var(--muted)">青色申告の帳簿と申告書を作成できる会計ソフト（弥生）</small></li><li style="margin:4px 0"><a href="https://px.a8.net/svt/ejp?a8mat=4BEK9C+E2NWKY+35XE+601S2&id1=kakutei&id2=iryouhi" rel="nofollow sponsored">やよいの白色申告オンライン</a><img border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BEK9C+E2NWKY+35XE+601S2" alt=""><br><small style="color:var(--muted)">白色申告向け。収支内訳書と申告書を作成（弥生）</small></li><li style="margin:4px 0"><a href="https://px.a8.net/svt/ejp?a8mat=4BEK9C+E39C6Q+4JGQ+BX3J6&id1=kakutei&id2=iryouhi" rel="nofollow sponsored">自動化でカンタンに書類作成 マネーフォワード クラウド確定申告</a><img border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BEK9C+E39C6Q+4JGQ+BX3J6" alt=""><br><small style="color:var(--muted)">銀行・カードの明細を取り込んで帳簿を作成（マネーフォワード）</small></li></ul><p style="margin:8px 0 0;font-size:.78rem;color:var(--muted)">料金・機能は各社のサイトでご確認ください。当サイトの計算結果は、どのソフトを使っても同じです。</p></div><!--/sw-ad-->
+
+  <div class="card">
+    <h2>医療費控除の計算式</h2>
+    <p>控除額は「実際に支払った医療費 − 保険金などで戻ったお金 − 10万円」で、上限は200万円です。総所得金額等が200万円未満の人は、10万円のかわりに総所得金額等の5%を引きます。給与だけの人なら、年収およそ297万円未満が目安です。</p>
+    <p>控除額がそのまま戻るわけではありません。控除の分だけ税金のかかる所得が減り、その人の税率に応じて所得税と住民税が安くなります。</p>
+    <h2 style="margin-top:14px">対象になる費用・ならない費用</h2>
+    <table class="info">
+      <tr><th>費用</th><th>扱い</th></tr>
+      <tr><td>病院の診療費・治療費、入院費</td><td>対象</td></tr>
+      <tr><td>通院の電車代・バス代</td><td>対象</td></tr>
+      <tr><td>タクシー代</td><td>原則対象外（公共交通機関が使えない場合は対象）</td></tr>
+      <tr><td>自家用車のガソリン代・駐車場代</td><td>対象外</td></tr>
+      <tr><td>市販のかぜ薬など治療のための薬</td><td>対象</td></tr>
+      <tr><td>ビタミン剤など予防・健康増進のための薬</td><td>対象外</td></tr>
+      <tr><td>歯の治療（金歯なども一般的な範囲なら）</td><td>対象</td></tr>
+      <tr><td>歯列矯正</td><td>子どもの不正咬合など必要なものは対象、美容目的は対象外</td></tr>
+      <tr><td>ふつうの近視・遠視のメガネ、コンタクト</td><td>対象外</td></tr>
+      <tr><td>人間ドック・健康診断</td><td>原則対象外（重い病気が見つかり治療した場合は対象）</td></tr>
+      <tr><td>出産の定期検診・入院費</td><td>対象（出産育児一時金は差し引く）</td></tr>
+      <tr><td>不妊治療</td><td>医師に払った費用は対象</td></tr>
+      <tr><td>自己都合の差額ベッド代</td><td>対象外</td></tr>
+    </table>
+    <p class="note">介護サービスやおむつ代は、種類や証明書の有無で扱いが変わります。迷うものは、国税庁のページか税務署で確認してください。</p>
+  </div>
+
+  <div class="card faq">
+    <h2>医療費控除のよくある質問</h2>
+    <h3>医療費が10万円を超えないと受けられない？</h3>
+    <p>総所得金額等が200万円未満の人は、10万円を超えていなくても、総所得金額等の5%を超えていれば受けられます。このツールは年収からこの判定もしています。</p>
+    <h3>家族の医療費も合計できる？</h3>
+    <p>生計を一にする配偶者や親族のために支払った分は合計できます。扶養に入っているかどうかは関係なく、実際に支払った人が控除を受けます。</p>
+    <h3>セルフメディケーション税制とは？</h3>
+    <p>対象の市販薬を年12,000円を超えて買ったときに、超えた分（上限88,000円）を所得から引ける制度です。本人が健康診断や予防接種などを受けていることが条件です。家族の分の薬代も合計できますが、この条件が必要なのは申告する本人だけです。</p>
+    <h3>医療費控除と併用できる？</h3>
+    <p>できません。どちらか一方を選びます。申告したあとに、更正の請求や修正申告でもう一方に変えることもできないので、申告の前に比べておくことが大切です。</p>
+    <h3>セルフメディケーション税制はいつまで？</h3>
+    <p>2026年分は従来どおり使えます。令和8年度の税制改正で、2027年以降はスイッチOTC医薬品の期限がなくなり、それ以外の対象品は2031年12月31日の購入分まで延長されました。対象の薬は変わることがあるので、厚生労働省の一覧で確認してください。</p>
+    <h3>どうやって申告する？</h3>
+    <p>確定申告書に「医療費控除の明細書」または「セルフメディケーション税制の明細書」を付けて提出します。会社員も確定申告が必要です。健康保険組合などの医療費通知を使うと明細の記入を減らせ、マイナポータル連携を使うと医療費の情報を自動で入力できます。</p>
+    <h3>領収書は提出する？</h3>
+    <p>提出しなくてかまいませんが、自宅で5年間保管します。税務署から提示を求められることがあります。セルフメディケーション税制の健康診断などの書類も、同じく5年間保管します。</p>
+    <h3>去年の分も申告できる？</h3>
+    <p>確定申告の義務がない人の還付申告は、対象の年の翌年1月1日から5年間できます。</p>
+  </div>
+
+  <div class="card" id="related"></div>
+
+  <footer>令和8年（2026年）分の所得税・令和9年度分の住民税をもとにした、扶養家族がいない会社員の場合の概算です。社会保険料は年収の約15%（40歳以上は約15.8%）として計算しています。住民税は標準の税率で計算しており、住んでいる地域によって変わることがあります。令和8年分の給与所得控除と基礎控除は、令和8年12月1日から施行される金額で計算しています。令和7年分も控除額の計算式は同じですが、戻る税金の額は変わります。実際の金額は、税務署や税理士にご確認ください。</footer>
+<!--sw-foot-->
+<div style="font-size:.8rem;color:var(--muted);margin-top:18px;border-top:1px solid var(--line);padding-top:14px"><p style="margin:0 0 10px">あわせて使いたい：<a href="/furusato/">ふるさと納税 かんたん計算</a>・<a href="/nisa/">新NISA・iDeCo かんたん計算</a>・<a href="/nenshu/">年収・月収別 手取り早見表</a></p><p style="margin:0 0 6px;font-weight:600">計算の根拠（公的機関などの情報）</p><ul style="margin:0 0 10px;padding-left:1.2em"><li><a href="https://www.nta.go.jp/taxes/shiraberu/shinkoku/tokushu/index.htm" target="_blank" rel="noopener">国税庁 確定申告特集</a></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1500.htm" target="_blank" rel="noopener">国税庁 No.1500 雑所得</a></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2070.htm" target="_blank" rel="noopener">国税庁 No.2070 青色申告制度</a></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice.htm" target="_blank" rel="noopener">国税庁 インボイス制度</a></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2260.htm" target="_blank" rel="noopener">国税庁 No.2260 所得税の税率</a></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1120.htm" target="_blank" rel="noopener">国税庁 No.1120 医療費を支払ったとき（医療費控除）</a></li><li><a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1129.htm" target="_blank" rel="noopener">国税庁 No.1129 セルフメディケーション税制</a></li><li><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000124853.html" target="_blank" rel="noopener">厚生労働省 セルフメディケーション税制の対象医薬品</a></li></ul><p style="margin:0 0 10px">最終更新日：2026年10月20日</p><nav style="display:flex;flex-wrap:wrap;gap:6px 16px"><a href="/sites/">お金の計算サイト一覧</a><a href="/about/">運営者情報</a><a href="/privacy/">プライバシーポリシー</a><a href="/contact/">お問い合わせ</a></nav></div>
+<!--/sw-foot-->
+</div>
+
+<script src="../assets/site.js"></script>
+<script src="../assets/calc.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+
+function calc() {
+  const out = $("result");
+  out.hidden = false;
+  const salary = num("salary") * MAN;
+  if (!salary) { out.innerHTML = '<p class="err">年収を入力してください。</p>'; return; }
+  const paid = num("paid"), hoten = num("hoten"), otc = num("otc");
+  const eligible = $("check").value === "yes";
+  const social = socialEstimate(salary, $("age").value === "40");
+  const before = taxes({ salary, other: 0, social, ded: 0 });
+  const floorAmount = Math.min(100000, Math.floor(before.income * 0.05));
+  const medical = Math.min(2000000, Math.max(0, paid - hoten - floorAmount));
+  const self = eligible ? Math.min(88000, Math.max(0, otc - 12000)) : 0;
+  const effect = ded => {
+    const after = taxes({ salary, other: 0, social, ded });
+    const it = before.incomeTax - after.incomeTax, rt = before.residentTax - after.residentTax;
+    return { ded, it, rt, total: it + rt };
+  };
+  const m = effect(medical), s = effect(self);
+  const useSelf = s.total > m.total;
+  const best = useSelf ? s : m;
+  const bestName = best.ded <= 0 ? "今回は対象になりません" : useSelf ? "セルフメディケーション税制" : "医療費控除";
+  const short = Math.max(0, floorAmount - Math.max(0, paid - hoten)) + 1;
+
+  out.innerHTML = `
+    <div class="big">
+      <div class="stat good"><div class="k">得な方法</div><div class="v" style="font-size:1rem">${bestName}</div></div>
+      <div class="stat good"><div class="k">安くなる税金の目安</div><div class="v">${yen(best.total)}</div></div>
+      <div class="stat"><div class="k">あなたの所得税率</div><div class="v">${Math.round(before.rate * 100)}%</div></div>
+    </div>
+    <table class="info">
+      <tr><th></th><th class="num">医療費控除</th><th class="num">セルフメディケーション</th></tr>
+      <tr><td>控除額</td><td class="num">${yen(m.ded)}</td><td class="num">${yen(s.ded)}</td></tr>
+      <tr><td>安くなる所得税</td><td class="num">${yen(m.it)}</td><td class="num">${yen(s.it)}</td></tr>
+      <tr><td>安くなる住民税（翌年度分）</td><td class="num">${yen(m.rt)}</td><td class="num">${yen(s.rt)}</td></tr>
+      <tr><td>合計</td><td class="num">${yen(m.total)}</td><td class="num">${yen(s.total)}</td></tr>
+    </table>
+    <p class="note">医療費から差し引く額は${yen(floorAmount)}です。${!m.ded ? `医療費（保険金などを除く）があと${yen(short)}増えると、医療費控除の対象になります。` : ""}</p>
+    ${!eligible && otc ? '<p class="note">健康診断や予防接種などを受けていないため、セルフメディケーション税制は0円で計算しています。</p>' : ""}
+    ${otc && m.ded ? '<p class="note">市販薬のうち治療のために買ったものは、医療費控除の医療費にも入れられます。上の「支払った医療費」に含めて比べてください。</p>' : ""}
+    <p class="note">医療費控除とセルフメディケーション税制は併用できず、申告後に変えることもできません。確定申告が必要な副業があるかは → <a href="/kakutei/">副業の確定申告 必要？判定</a></p>`;
+  out.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+$("calc").addEventListener("click", calc);
+</script>
+</body>
+</html>
